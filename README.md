@@ -13,19 +13,16 @@ I'm an economist who enjoys turning complex ideas into models, code and interact
 - **Programming:** Python, SQL, Stata, R and JavaScript
 - **Creative coding:** interactive websites, browser games and simulations
 
-## Selected projects
+## Research & Publications
 
-| Project | What it's about |
-| :--- | :--- |
-| [🎄 The Christmas Miracle](https://github.com/Pokpongg/merry-christmas-snow-globe) | An interactive, bilingual Christmas snow globe with a little storytelling magic. [Open website](https://pokpongg.github.io/merry-christmas-snow-globe/) |
-| [🐜 Antworks](https://github.com/Pokpongg/antworks) | A browser-based ant simulation exploring autonomous behaviour and emergent patterns. |
-| [📈 Gold Price Scraping](https://github.com/Pokpongg/gold-price-scraping-gta) | Gold price data collection and automation. |
-| [🗄️ SQL via Python](https://github.com/Pokpongg/sql_via_python) | Working with databases through Python. |
-| [📊 Seasonal Adjustment](https://github.com/Pokpongg/seasonal_adjustment_eviews) | Seasonal adjustment using EViews. |
+- [PIER Research Profile](https://www.pier.or.th/en/members/tapanat-paiboonsin/)
+- [Efficiency at a Cost: How a Fiscal Rule on Disbursement Timelines Shifted Public Investment Towards Repairs](https://doi.org/10.1111/apce.70068) — *Annals of Public and Cooperative Economics*, Wiley (2026)
 
 ## Languages & tools
 
 `Python` · `SQL` · `Stata` · `R` · `JavaScript` · `HTML` · `CSS` · `EViews` · `Git`
+
+*(Mostly arguing with AI LOL)*
 
 ## สวัสดีครับ ผม Pp 🇹🇭
 
