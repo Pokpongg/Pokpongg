@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Pp 👋</h1>
+<h1 align="center">Hi, I'm Pp' 👋</h1>
 <p align="center"><strong>Economist · Developer · Creator</strong></p>
 <p align="center"><em>Exploring the intersection of economics, mathematics, data science and creative coding.</em></p>
 <p align="center"><a href="#english">English</a> · <a href="#thai">ภาษาไทย</a></p>
@@ -42,7 +42,7 @@ Related versions of the 2026 fiscal-rule study:
 
 <a id="thai"></a>
 
-<h1 align="center">สวัสดีครับ เรา Pp 👋</h1>
+<h1 align="center">สวัสดี เรา ปป. 👋</h1>
 <p align="center"><strong>นักเศรษฐศาสตร์ · นักพัฒนา · นักสร้างสรรค์</strong></p>
 <p align="center"><em>สำรวจจุดบรรจบของเศรษฐศาสตร์ คณิตศาสตร์ วิทยาการข้อมูล และการเขียนโปรแกรมเชิงสร้างสรรค์</em></p>
 
